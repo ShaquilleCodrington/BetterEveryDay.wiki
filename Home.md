@@ -5,12 +5,13 @@ Welcome to the Better Every Day Wiki.
 This wiki is the official source of documentation for Better Every Day. Whether you're using the application for the first time, following the latest beta updates, or contributing to development, you'll find the most up-to-date information here.
 
 ---
+### Ready to try Better Every Day?
 
-# ⬇ Download Better Every Day
+**➡️ Download the latest beta release:**
 
-The latest beta version is always available from the **GitHub Releases** page.
+https://github.com/ShaquilleCodrington/BetterEveryDay/releases
 
-**➡️ Download the latest release here** https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+The latest release is always available on GitHub and includes automatic updates for future versions.
 
 ### Current Beta
 
@@ -22,20 +23,22 @@ The latest beta version is always available from the **GitHub Releases** page.
 Once installed, Better Every Day will automatically notify you whenever a new version is available.
 
 ---
- ### ⚠️ Windows Installation Notice ###
+ ### ⚠️ Windows Installation Notice 
 
 Because Better Every Day is currently in active beta development, the Windows installer is not yet digitally signed.
 
 When launching the installer for the first time, Windows Defender SmartScreen may display a warning similar to the one below.
 
-This is expected during the current beta.
+This is expected during the current beta. Better Every Day is distributed through the official GitHub repository. Future releases will include a verified digital signature to remove this warning.
 
 If you downloaded Better Every Day from the official GitHub Releases page, you can safely continue by selecting:
 
-More info (if shown on your system)
-Run anyway
+1. Select **More info** (if shown).
+2. Select **Run anyway**.
 
-(Insert screenshot here.)
+
+ <img width="333" height="333" alt="Unknown Publisher warning" src="https://github.com/user-attachments/assets/977579b9-da48-45dc-a22a-8b2c19ec5c42" />
+
 
 ---
 
@@ -167,20 +170,6 @@ Use the links below to explore Better Every Day.
 
 ---
 
-## Development
-
-* Technology Stack
-* Project Structure
-* Building from Source
-* Release Process
-
-## Roadmap
-
-* Current Development
-* Upcoming Features
-* Future Vision
-
----
 
 # Roadmap
 
