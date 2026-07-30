@@ -10,9 +10,7 @@ This wiki is the official source of documentation for Better Every Day. Whether 
 
 The latest beta version is always available from the **GitHub Releases** page.
 
-**➡️ Download the latest release here**
-
-*(Link to the GitHub Releases page.)*
+**➡️ Download the latest release here** https://github.com/ShaquilleCodrington/BetterEveryDay/releases
 
 ### Current Beta
 
