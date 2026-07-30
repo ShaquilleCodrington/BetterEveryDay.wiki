@@ -22,6 +22,22 @@ The latest beta version is always available from the **GitHub Releases** page.
 Once installed, Better Every Day will automatically notify you whenever a new version is available.
 
 ---
+ ### ⚠️ Windows Installation Notice ###
+
+Because Better Every Day is currently in active beta development, the Windows installer is not yet digitally signed.
+
+When launching the installer for the first time, Windows Defender SmartScreen may display a warning similar to the one below.
+
+This is expected during the current beta.
+
+If you downloaded Better Every Day from the official GitHub Releases page, you can safely continue by selecting:
+
+More info (if shown on your system)
+Run anyway
+
+(Insert screenshot here.)
+
+---
 
 # Our Mission
 
@@ -115,6 +131,7 @@ Use the links below to explore Better Every Day.
 
 * Home
 * Installation
+* Windows Installation Notice
 * First Launch
 * Updating Better Every Day
 
