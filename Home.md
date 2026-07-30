@@ -1,10 +1,27 @@
 # Better Every Day Wiki
 
-# Home
-
 Welcome to the Better Every Day Wiki.
 
 This wiki is the official source of documentation for Better Every Day. Whether you're using the application for the first time, following the latest beta updates, or contributing to development, you'll find the most up-to-date information here.
+
+---
+
+# ⬇ Download Better Every Day
+
+The latest beta version is always available from the **GitHub Releases** page.
+
+**➡️ Download the latest release here**
+
+*(Link to the GitHub Releases page.)*
+
+### Current Beta
+
+* ✅ Windows Installer
+* ✅ Automatic Updates
+* ✅ Free During Beta
+* 🚧 Active Development
+
+Once installed, Better Every Day will automatically notify you whenever a new version is available.
 
 ---
 
@@ -92,15 +109,18 @@ Current priorities include:
 
 ---
 
-# Wiki Navigation
+## Wiki Navigation
 
-## Getting Started
+Use the links below to explore Better Every Day.
 
+### 🏁 Getting Started
+
+* Home
 * Installation
 * First Launch
 * Updating Better Every Day
 
-## Using Better Every Day
+### 📚 Using Better Every Day
 
 * Dashboard
 * Tasks
@@ -110,6 +130,27 @@ Current priorities include:
 * Sessions
 * Timer
 * Congruence
+
+### 💻 Development
+
+* Technology Stack
+* Project Structure
+* Building from Source
+* Release Process
+
+### 🗺️ Roadmap
+
+* Current Development
+* Upcoming Features
+* Future Vision
+
+### 🔗 Quick Links
+
+* **Download the latest release:** https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+* **Project README:** https://github.com/ShaquilleCodrington/BetterEveryDay/blob/main/README.md
+* **Wiki Home:** https://github.com/ShaquilleCodrington/BetterEveryDay/wiki
+
+---
 
 ## Development
 
