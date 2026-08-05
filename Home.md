@@ -7,9 +7,12 @@ This wiki is the official source of documentation for Better Every Day. Whether 
 ---
 ### Ready to try Better Every Day?
 
+#### ➡️Try online at 
+* https://bettereveryday-95y.pages.dev
+
 **➡️ Download the latest beta release:**
 
-https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+* https://github.com/ShaquilleCodrington/BetterEveryDay/releases
 
 The latest release is always available on GitHub and includes automatic updates for future versions.
 
