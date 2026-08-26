@@ -1,20 +1,22 @@
 # Better Every Day Wiki
 
-Welcome to the Better Every Day Wiki.
+Welcome to the **Better Every Day Wiki**.
 
-This wiki is the official source of documentation for Better Every Day. Whether you're using the application for the first time, following the latest beta updates, or contributing to development, you'll find the most up-to-date information here.
+This wiki is the official source of documentation for Better Every Day. Whether you're trying the application for the first time, following the latest beta releases, or contributing to development, you'll find the latest information about the project, its features, and its direction here.
 
 ---
-### Ready to try Better Every Day?
 
-#### ➡️Try online at 
-* https://bettereveryday-95y.pages.dev
+### 🚀 Ready to Try Better Every Day?
 
-**➡️ Download the latest beta release:**
+#### ➡️ Try Better Every Day Online
 
-* https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+https://bettereveryday-95y.pages.dev/
 
-The latest release is always available on GitHub and includes automatic updates for future versions.
+#### ➡️ Download the Latest Beta Release
+
+https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+
+The latest release is always available through GitHub and includes automatic updates for future versions.
 
 ### Current Beta
 
@@ -23,10 +25,11 @@ The latest release is always available on GitHub and includes automatic updates 
 * ✅ Free During Beta
 * 🚧 Active Development
 
-Once installed, Better Every Day will automatically notify you whenever a new version is available.
+Better Every Day is approaching the next stage of its beta development. Current releases are focused on stability, edge-case testing, and final refinements as we prepare for broader releases.
 
 ---
- ### ⚠️ Windows Installation Notice 
+
+### ⚠️ Windows Installation Notice
 
 Because Better Every Day is currently in active beta development, the Windows installer is not yet digitally signed.
 
@@ -39,19 +42,19 @@ If you downloaded Better Every Day from the official GitHub Releases page, you c
 1. Select **More info** (if shown).
 2. Select **Run anyway**.
 
-
- <img width="333" height="333" alt="Unknown Publisher warning" src="https://github.com/user-attachments/assets/977579b9-da48-45dc-a22a-8b2c19ec5c42" />
-
+<img width="333" height="333" alt="Unknown Publisher warning" src="https://github.com/user-attachments/assets/977579b9-da48-45dc-a22a-8b2c19ec5c42" />
 
 ---
 
 # Our Mission
 
-Better Every Day exists to reduce the friction between ideas and action.
+Better Every Day exists to **reduce the friction between ideas and action**.
 
-Whether you're planning tomorrow, writing notes during a meeting, completing daily habits, or tracking a long-term journey, the application should help you continue your work effortlessly.
+Whether you're planning tomorrow, writing notes during a meeting, completing daily habits, or tracking a long-term journey, Better Every Day is designed to help you continue your work naturally.
 
-Our long-term vision is a productivity platform that grows alongside its users—starting with a powerful desktop experience and expanding through continuity across devices, thoughtful collaboration, and tools that support both individuals and teams.
+We began with a local-first desktop experience and are now expanding toward a connected productivity ecosystem where your work can continue with you across **Desktop → Web → Mobile**.
+
+Our long-term vision is to build a platform that grows alongside its users—supporting personal productivity today while creating a foundation for continuity, collaboration, and tools that support individuals and teams.
 
 Every release is guided by one simple principle:
 
@@ -61,11 +64,17 @@ Every release is guided by one simple principle:
 
 # What is Better Every Day?
 
-Better Every Day is an offline-first desktop productivity platform designed to bring the essential parts of your workflow into one organized workspace.
+Better Every Day is a **local-first productivity platform** designed to bring the essential parts of your workflow into one organized workspace.
 
-Instead of switching between multiple applications for notes, tasks, planning, and focus sessions, Better Every Day combines them into a single experience that is built to grow with you.
+Instead of switching between multiple applications for notes, tasks, planning, and focus, Better Every Day brings these experiences together while allowing users to develop workflows that fit the way they work.
 
-The application is currently in active beta development, with new improvements and features released regularly based on real-world usage and community feedback.
+Better Every Day began as a desktop application. With the completion of **Continuity**, the foundation now extends beyond a single device.
+
+Your environment is designed to belong to **you**, rather than a particular device.
+
+Better Every Day remains local-first while using cloud infrastructure to help maintain continuity between supported environments.
+
+The platform continues to evolve through regular releases, real-world usage, and community feedback.
 
 ---
 
@@ -77,21 +86,21 @@ Every feature should make work easier, not more complicated.
 
 ## Offline First
 
-Your productivity should never depend on an internet connection.
+Your productivity should never depend entirely on an internet connection.
 
 ## Personal Productivity
 
-Every person works differently. Better Every Day is designed to support different workflows instead of forcing one.
+Everyone works differently. Better Every Day is designed to support different workflows instead of forcing one way of working.
 
 ## Continuous Improvement
 
-The application evolves through thoughtful iteration, regular releases, and user feedback.
+Better Every Day evolves through thoughtful iteration, regular releases, and user feedback.
 
-## Continuity (Future Vision)
+## Continuity
 
-Your work should belong to you—not to a particular device.
+Your work should belong to **you—not to a particular device**.
 
-As Better Every Day grows, users will be able to continue their work naturally across desktops, operating systems, and eventually mobile devices through secure synchronization and continuity features.
+Better Every Day now has the foundation to maintain your environment across supported platforms while preserving the local-first experience.
 
 ---
 
@@ -110,6 +119,7 @@ Better Every Day currently includes:
 * Folder organization
 * Automatic desktop updates
 * Native desktop installation
+* Continuity
 
 These features continue to evolve with every release.
 
@@ -117,15 +127,18 @@ These features continue to evolve with every release.
 
 # Current Beta Status
 
-Better Every Day is currently in Beta.
+Better Every Day is currently in **Beta**.
+
+The project has moved beyond its initial development foundation and is now focused on refining the experience and testing edge cases as we prepare for the next stage of releases.
 
 Current priorities include:
 
-* Improving stability
-* Expanding documentation
-* Refining the user experience
-* Preparing future storage improvements
-* Gathering user feedback
+* Stability and edge-case testing
+* User experience refinement
+* Continuity refinement
+* Performance
+* Documentation
+* Gathering and acting on user feedback
 
 ---
 
@@ -158,6 +171,7 @@ Use the links below to explore Better Every Day.
 * Project Structure
 * Building from Source
 * Release Process
+* Continuity
 
 ### 🗺️ Roadmap
 
@@ -173,32 +187,30 @@ Use the links below to explore Better Every Day.
 
 ---
 
-
 # Roadmap
 
 ## Current Focus
 
 * Beta refinement
-* Documentation
+* Stability and edge-case testing
 * User experience improvements
-* Performance
-* Stability
+* Continuity refinement
+* Feedback collection
 
 ## Upcoming
 
-* SQLite storage
-* Improved session history
-* Habit tracking
-* Calendar integration
+* Seamless synchronization
+* Social Media styled Feedback Board
+* Dedicated mobile application
+* Continued beta refinement
 
 ## Future Vision
 
-* Continuity between desktop devices
 * Cross-platform continuity
-* Mobile companion application
 * Better Every Day Office
 * Collaboration
 * AI-powered productivity tools
+* A larger connected Better Every Day ecosystem
 
 ---
 
@@ -206,9 +218,9 @@ Use the links below to explore Better Every Day.
 
 Better Every Day is more than a collection of productivity tools.
 
-It is a platform focused on helping people organize their work, stay focused, and continue making progress every day.
+It is becoming a **productivity ecosystem** focused on helping people organize their work, stay focused, and continue making progress every day.
 
-As the application grows, every new feature will be evaluated against one guiding question:
+As Better Every Day grows, every new feature will be evaluated against one guiding question:
 
 > **Does this reduce friction and help people continue their work more naturally?**
 
