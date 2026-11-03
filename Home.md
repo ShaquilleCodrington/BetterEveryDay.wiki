@@ -8,39 +8,6 @@ BetterEveryDay is a free, open-source productivity ecosystem designed to help st
 
 ---
 
-## Wiki Navigation
-
-### Getting Started
-- [[Installation](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Installation)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Installation)
-- [[Windows Installation Notice](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Windows-Installation-Notice)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Windows-Installation-Notice)
-- [[First Launch](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/First-Launch)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/First-Launch)
-- [[Updating BetterEveryDay](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Updating-BetterEveryDay)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Updating-BetterEveryDay)
-
-### Using BetterEveryDay
-- [[Dashboard](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Dashboard)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Dashboard)
-- [[Tasks](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Tasks)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Tasks)
-- [[Calendar](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Calendar)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Calendar)
-- [[Notes](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notes)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notes)
-- [[Notebooks](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notebooks)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notebooks)
-- [[Journeys](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Journeys)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Journeys)
-- [[Sessions](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Sessions)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Sessions)
-- [[Timer](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Timer)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Timer)
-- [[Congruence](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Congruence)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Congruence)
-- [[Continuity](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Continuity)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Continuity)
-
-### Development
-- [[Technology Stack](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Technology-Stack)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Technology-Stack)
-- [[Project Structure](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Project-Structure)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Project-Structure)
-- [[Building from Source](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Building-from-Source)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Building-from-Source)
-- [[Release Process](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Release-Process)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Release-Process)
-
-### Roadmap
-- [[Current Development](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Current-Development)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Current-Development)
-- [[Upcoming Features](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Upcoming-Features)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Upcoming-Features)
-- [[Future Vision](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Future-Vision)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Future-Vision)
-
----
-
 ## Our Mission
 
 BetterEveryDay exists to make personal progress easier to organize, understand, and sustain. It brings the tools, structure, and visibility needed to turn intentions into action—and action into meaningful progress.
