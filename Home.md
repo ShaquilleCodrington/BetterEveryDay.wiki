@@ -1,227 +1,176 @@
-# Better Every Day Wiki
+# BetterEveryDay
 
-Welcome to the **Better Every Day Wiki**.
+**Make becoming better every day feel easier than it did yesterday.**
 
-This wiki is the official source of documentation for Better Every Day. Whether you're trying the application for the first time, following the latest beta releases, or contributing to development, you'll find the latest information about the project, its features, and its direction here.
+BetterEveryDay is a free, open-source productivity ecosystem designed to help students and young professionals organize their work, track their progress, pursue their goals, and keep everything moving forward.
 
----
-
-### 🚀 Ready to Try Better Every Day?
-
-#### ➡️ Try Better Every Day Online
-
-https://bettereveryday-95y.pages.dev/
-
-#### ➡️ Download the Latest Beta Release
-
-https://github.com/ShaquilleCodrington/BetterEveryDay/releases
-
-The latest release is always available through GitHub and includes automatic updates for future versions.
-
-### Current Beta
-
-* ✅ Windows Installer
-* ✅ Automatic Updates
-* ✅ Free During Beta
-* 🚧 Active Development
-
-Better Every Day is approaching the next stage of its beta development. Current releases are focused on stability, edge-case testing, and final refinements as we prepare for broader releases.
-
----
-
-### ⚠️ Windows Installation Notice
-
-Because Better Every Day is currently in active beta development, the Windows installer is not yet digitally signed.
-
-When launching the installer for the first time, Windows Defender SmartScreen may display a warning similar to the one below.
-
-This is expected during the current beta. Better Every Day is distributed through the official GitHub repository. Future releases will include a verified digital signature to remove this warning.
-
-If you downloaded Better Every Day from the official GitHub Releases page, you can safely continue by selecting:
-
-1. Select **More info** (if shown).
-2. Select **Run anyway**.
-
-<img width="333" height="333" alt="Unknown Publisher warning" src="https://github.com/user-attachments/assets/977579b9-da48-45dc-a22a-8b2c19ec5c42" />
-
----
-
-# Our Mission
-
-Better Every Day exists to **reduce the friction between ideas and action**.
-
-Whether you're planning tomorrow, writing notes during a meeting, completing daily habits, or tracking a long-term journey, Better Every Day is designed to help you continue your work naturally.
-
-We began with a local-first desktop experience and are now expanding toward a connected productivity ecosystem where your work can continue with you across **Desktop → Web → Mobile**.
-
-Our long-term vision is to build a platform that grows alongside its users—supporting personal productivity today while creating a foundation for continuity, collaboration, and tools that support individuals and teams.
-
-Every release is guided by one simple principle:
-
-> **Make becoming better every day feel easier than it did yesterday.**
-
----
-
-# What is Better Every Day?
-
-Better Every Day is a **local-first productivity platform** designed to bring the essential parts of your workflow into one organized workspace.
-
-Instead of switching between multiple applications for notes, tasks, planning, and focus, Better Every Day brings these experiences together while allowing users to develop workflows that fit the way they work.
-
-Better Every Day began as a desktop application. With the completion of **Continuity**, the foundation now extends beyond a single device.
-
-Your environment is designed to belong to **you**, rather than a particular device.
-
-Better Every Day remains local-first while using cloud infrastructure to help maintain continuity between supported environments.
-
-The platform continues to evolve through regular releases, real-world usage, and community feedback.
-
----
-
-# Core Principles
-
-## Reduce Friction
-
-Every feature should make work easier, not more complicated.
-
-## Offline First
-
-Your productivity should never depend entirely on an internet connection.
-
-## Personal Productivity
-
-Everyone works differently. Better Every Day is designed to support different workflows instead of forcing one way of working.
-
-## Continuous Improvement
-
-Better Every Day evolves through thoughtful iteration, regular releases, and user feedback.
-
-## Continuity
-
-Your work should belong to **you—not to a particular device**.
-
-Better Every Day now has the foundation to maintain your environment across supported platforms while preserving the local-first experience.
-
----
-
-# Current Features
-
-Better Every Day currently includes:
-
-* Dashboard
-* Tasks
-* Notes
-* Notebook organization
-* Journeys
-* Sessions
-* Congruence workspace selection
-* Floating Timer
-* Folder organization
-* Automatic desktop updates
-* Native desktop installation
-* Continuity
-
-These features continue to evolve with every release.
-
----
-
-# Current Beta Status
-
-Better Every Day is currently in **Beta**.
-
-The project has moved beyond its initial development foundation and is now focused on refining the experience and testing edge cases as we prepare for the next stage of releases.
-
-Current priorities include:
-
-* Stability and edge-case testing
-* User experience refinement
-* Continuity refinement
-* Performance
-* Documentation
-* Gathering and acting on user feedback
+**[[BetterEveryDay Website](https://bettereveryday.study/)](https://bettereveryday.study/)** · **[[Download the Latest Release](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)**
 
 ---
 
 ## Wiki Navigation
 
-Use the links below to explore Better Every Day.
+### Getting Started
+- [[Installation](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Installation)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Installation)
+- [[Windows Installation Notice](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Windows-Installation-Notice)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Windows-Installation-Notice)
+- [[First Launch](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/First-Launch)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/First-Launch)
+- [[Updating BetterEveryDay](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Updating-BetterEveryDay)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Updating-BetterEveryDay)
 
-### 🏁 Getting Started
+### Using BetterEveryDay
+- [[Dashboard](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Dashboard)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Dashboard)
+- [[Tasks](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Tasks)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Tasks)
+- [[Calendar](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Calendar)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Calendar)
+- [[Notes](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notes)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notes)
+- [[Notebooks](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notebooks)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Notebooks)
+- [[Journeys](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Journeys)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Journeys)
+- [[Sessions](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Sessions)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Sessions)
+- [[Timer](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Timer)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Timer)
+- [[Congruence](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Congruence)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Congruence)
+- [[Continuity](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Continuity)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Continuity)
 
-* Home
-* Installation
-* Windows Installation Notice
-* First Launch
-* Updating Better Every Day
+### Development
+- [[Technology Stack](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Technology-Stack)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Technology-Stack)
+- [[Project Structure](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Project-Structure)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Project-Structure)
+- [[Building from Source](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Building-from-Source)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Building-from-Source)
+- [[Release Process](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Release-Process)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Release-Process)
 
-### 📚 Using Better Every Day
-
-* Dashboard
-* Tasks
-* Notes
-* Notebooks
-* Journeys
-* Sessions
-* Timer
-* Congruence
-
-### 💻 Development
-
-* Technology Stack
-* Project Structure
-* Building from Source
-* Release Process
-* Continuity
-
-### 🗺️ Roadmap
-
-* Current Development
-* Upcoming Features
-* Future Vision
-
-### 🔗 Quick Links
-
-* **Download the latest release:** https://github.com/ShaquilleCodrington/BetterEveryDay/releases
-* **Project README:** https://github.com/ShaquilleCodrington/BetterEveryDay/blob/main/README.md
-* **Wiki Home:** https://github.com/ShaquilleCodrington/BetterEveryDay/wiki
+### Roadmap
+- [[Current Development](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Current-Development)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Current-Development)
+- [[Upcoming Features](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Upcoming-Features)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Upcoming-Features)
+- [[Future Vision](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Future-Vision)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki/Future-Vision)
 
 ---
 
-# Roadmap
+## Our Mission
 
-## Current Focus
+BetterEveryDay exists to make personal progress easier to organize, understand, and sustain. It brings the tools, structure, and visibility needed to turn intentions into action—and action into meaningful progress.
 
-* Beta refinement
-* Stability and edge-case testing
-* User experience improvements
-* Continuity refinement
-* Feedback collection
+## Core Principles
 
-## Upcoming
+**Reduce Friction**
 
-* Seamless synchronization
-* Social Media styled Feedback Board
-* Dedicated mobile application
-* Continued beta refinement
+Spend less time managing your productivity and more time making progress. BetterEveryDay brings your responsibilities, plans, and ideas together so you can focus on what matters.
 
-## Future Vision
+**Personal Progress**
 
-* Cross-platform continuity
-* Better Every Day Office
-* Collaboration
-* AI-powered productivity tools
-* A larger connected Better Every Day ecosystem
+Work toward your goals in a way that makes sense to you. Build routines, organize your priorities, and see your progress without being restricted to someone else's definition of productivity.
+
+**Continuous Improvement**
+
+Understand where you are, recognize how far you've come, and know what comes next. Turn everyday actions into visible progress and lasting growth.
+
+**Offline-First Experience**
+
+Stay productive wherever you are, with or without an internet connection. Your workspace remains accessible so an interrupted connection doesn't have to interrupt your progress.
+
+**Apple-Like Continuity**
+
+Enjoy a seamless, connected experience across your devices. Access and modify your notebooks, notes, tasks, and journeys wherever you are, with automatic and manual syncing keeping your work connected. Work offline when you need to, then carry on across devices without losing your place.
 
 ---
 
-# Looking Ahead
+## Current Features
 
-Better Every Day is more than a collection of productivity tools.
+### Dashboard
 
-It is becoming a **productivity ecosystem** focused on helping people organize their work, stay focused, and continue making progress every day.
+A central view of your workspace, bringing your responsibilities, activity, and progress into one place.
 
-As Better Every Day grows, every new feature will be evaluated against one guiding question:
+### Congruence
 
-> **Does this reduce friction and help people continue their work more naturally?**
+Backgrounds adjust to the kind of work you're doing, helping your environment reflect your current focus and activity.
 
-If the answer is yes, it belongs in Better Every Day.
+### Journeys
+
+Plan, execute, record your progress, and track your growth as you work toward meaningful goals.
+
+### Tasks
+
+Keep responsibilities in view. See tasks within your calendar, organize what needs to get done, and connect tasks to your Journeys.
+
+### Calendar
+
+Understand your time and see what's ahead. Visualize scheduled responsibilities, recognize how your commitments fit together, and get a clearer picture of the days ahead.
+
+### Notebooks
+
+More than a notepad. Built with flexible blocks that let you arrange thoughts, notes, and ideas in different ways.
+
+### Sessions & Timer
+
+Create focused work sessions, keep track of time, and bring structure to the way you approach your work.
+
+### Organization
+
+Use folders and flexible workspace structures to keep your information and activities organized.
+
+### Continuity
+
+Carry your application state across supported environments through local and cloud storage.
+
+### Automatic Updates
+
+Keep your desktop application up to date as new releases become available.
+
+---
+
+## Current Beta Status
+
+BetterEveryDay is actively developed and available in open beta. The application continues to evolve through direct development, testing, and community feedback.
+
+Current development priorities include:
+
+- Refining the overall user experience.
+- Improving performance, reliability, and consistency.
+- Continuing to develop Calendar and connected productivity workflows.
+- Expanding and improving documentation.
+- Gathering community feedback and incorporating user suggestions.
+- Developing the next capabilities of the BetterEveryDay ecosystem.
+
+## Windows Installation Notice
+
+Windows may display a Microsoft Defender SmartScreen warning when installing BetterEveryDay because the installer may not yet have an established signing reputation.
+
+If you downloaded the installer from the official [[GitHub Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)](https://github.com/ShaquilleCodrington/BetterEveryDay/releases) page, select **More info**, then **Run anyway**, if prompted.
+
+---
+
+## Roadmap
+
+### Current Focus
+
+- Continued refinement of the open beta.
+- User experience and workflow improvements.
+- Performance and reliability.
+- Community engagement and feedback.
+- Continued development of the BetterEveryDay ecosystem.
+
+### Upcoming Features
+
+- **Feedback Board** — A dedicated space for users to share suggestions, report issues, discuss ideas, and help shape development.
+- **Native Mobile Application** — A dedicated mobile experience extending BetterEveryDay beyond the current web experience.
+- Expanded productivity capabilities.
+- Further cross-platform improvements.
+
+### Future Vision
+
+BetterEveryDay is intended to grow beyond an individual productivity workspace into a connected ecosystem for personal and collaborative progress.
+
+- **BetterEveryDay Office** — An expanded workspace bringing more tools and capabilities together.
+- Collaboration and shared workspaces.
+- AI-powered productivity tools.
+- Expanded community experiences.
+- A larger connected ecosystem built around the way people learn, work, create, and grow.
+
+---
+
+## Quick Links
+
+- [[Open BetterEveryDay](https://bettereveryday.study/)](https://bettereveryday.study/)
+- [[GitHub Repository](https://github.com/ShaquilleCodrington/BetterEveryDay)](https://github.com/ShaquilleCodrington/BetterEveryDay)
+- [[Latest Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)
+- [[Project README](https://github.com/ShaquilleCodrington/BetterEveryDay#readme)](https://github.com/ShaquilleCodrington/BetterEveryDay#readme)
+- [[Project Wiki](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)
+
+---
+
+**BetterEveryDay is open source and growing alongside the people who use it.** Explore the application, share your feedback, and help shape what gets built next.
