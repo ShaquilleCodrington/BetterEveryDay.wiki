@@ -4,18 +4,10 @@
 
 BetterEveryDay is a free, open-source productivity ecosystem designed to help students and young professionals organize their work, track their progress, pursue their goals, and keep everything moving forward.
 
-BetterEveryDay Website - https://bettereveryday.study/       · Latest Releases -( https://github.com/ShaquilleCodrington/BetterEveryDay/releases
+* [BetterEveryDay Website](https://bettereveryday.study/)       
+* [Latest Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)
 
-## Navigation
 
-- [[Opening](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#bettereveryday)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#bettereveryday)
-- [[Our Mission](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#our-mission)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#our-mission)
-- [[Core Principles](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#core-principles)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#core-principles)
-- [[Current Features](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#current-features)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#current-features)
-- [[Current Beta Status](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#current-beta-status)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#current-beta-status)
-- [[Windows Installation Notice](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#windows-installation-notice)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#windows-installation-notice)
-- [[Roadmap](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#roadmap)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#roadmap)
-- [[Quick Links](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#quick-links)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#quick-links)
 
 ## Our Mission
 
@@ -58,7 +50,7 @@ Current priorities include:
 
 Windows may display a Microsoft Defender SmartScreen warning when installing BetterEveryDay because the installer may not yet have an established signing reputation.
 
-If you downloaded the installer from the official [[GitHub Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)](https://github.com/ShaquilleCodrington/BetterEveryDay/releases) page, select **More info**, then **Run anyway**, if prompted.
+If you downloaded the installer from the official [GitHub Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases) page, select **More info**, then **Run anyway**, if prompted.
 
 ## Roadmap
 
@@ -76,7 +68,7 @@ Areas of continued and future development include:
 
 ## Quick Links
 
-- [[BetterEveryDay Website](https://bettereveryday.study/)](https://bettereveryday.study/)
-- [[GitHub Repository](https://github.com/ShaquilleCodrington/BetterEveryDay)](https://github.com/ShaquilleCodrington/BetterEveryDay)
-- [[Latest Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)
-- [[Project Wiki](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)
+- [BetterEveryDay Website](https://bettereveryday.study/)
+- [GitHub Repository](https://github.com/ShaquilleCodrington/BetterEveryDay)
+- [Latest Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)
+- [Project Wiki](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)
