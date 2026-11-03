@@ -7,7 +7,8 @@ BetterEveryDay is a free, open-source productivity ecosystem designed to help st
 * [BetterEveryDay Website](https://bettereveryday.study/)       
 * [Latest Releases](https://github.com/ShaquilleCodrington/BetterEveryDay/releases)
 
-## Navigation
+
+# Navigation
 
 [Opening](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#bettereveryday)
 
