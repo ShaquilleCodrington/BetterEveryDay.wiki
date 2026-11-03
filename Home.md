@@ -8,10 +8,10 @@ BetterEveryDay is a free, open-source productivity ecosystem designed to help st
 
 ## Navigation
 
-- [[Opening](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#bettereveryday)](#bettereveryday)
-- [[Our Mission](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#our-mission)](#our-mission)
-- [[Core Principles](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#core-principles)](#core-principles)
-- [[Current Features](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#current-features)](#current-features)
+- [[Opening](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki)](#bettereveryday)
+- [[Our Mission](https://github.com/ShaquilleCodrington/BetterEveryDay/wikiour-mission)](#our-mission)
+- [[Core Principles](https://github.com/ShaquilleCodrington/BetterEveryDay/wikicore-principles)](#core-principles)
+- [[Current Features](https://github.com/ShaquilleCodrington/BetterEveryDay/wiki#our-mission#current-features)](#current-features)
 - [[Current Beta Status](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#current-beta-status)](#current-beta-status)
 - [[Windows Installation Notice](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#windows-installation-notice)](#windows-installation-notice)
 - [[Roadmap](https://chatgpt.com/g/g-p-69fe645a74c481919eb43f132b242d16-bettereveryday/c/6ae9ee81-3e94-83ea-b9d1-930d1f9ca2dc#roadmap)](#roadmap)
